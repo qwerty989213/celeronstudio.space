@@ -13,11 +13,11 @@
     <header class="navbar">
         <div class="container nav-content">
             <a href="#" class="logo">CELERON <span>STUDIO</span></a>
-            <nav class="nav-links">
+            <button class="burger-btn" id="burger-btn" aria-label="Меню">☰</button><nav class="nav-links" id="nav-links">
                 <a href="#history">История</a>
                 <a href="#games">Игры</a>
                 <a href="#upcoming">В разработке</a>
-                <a href="#contacts">Контакты</a>
+                <a href="#contacts">Контакты</a><div class="nav-indicator" id="nav-indicator"></div>
             </nav>
         </div>
     </header>
@@ -93,24 +93,33 @@
             <div class="container">
                 <h2 class="section-title">В разработке</h2>
                 <div class="upcoming-card">
-                    <div class="upcoming-header">
-                        <div>
+                    <div class="upcoming-top-grid">
+                        <div class="upcoming-main-info">
                             <span class="tag gold-tag">В разработке</span>
                             <h3>Fucking Adventures: New Year Edition</h3>
+                            <p class="game-desc">
+                                Новый год, атмосфера праздника и волшебства... Но РобТоп собирается навсегда удалить Geometry Dash! Четверо друзей не позволят этому случиться. Переживите захватывающее приключение команды, бросившей вызов самому создателю, чтобы спасти любимую игру от удаления.
+                            </p>
+                            <div class="platforms">
+                                <span class="platform-badge">Windows</span>
+                                <span class="platform-badge">Linux</span>
+                                <span class="platform-badge">Godot Engine</span>
+                            </div>
                         </div>
-                        <div class="release-date">
-                            <span class="date-label">Ориентировочный выход</span>
-                            <span class="date-value">14.02.2027</span>
-                        </div>
-                    </div>
-                    <p class="game-desc">
-                        Новый год, атмосфера праздника и волшебства... Но РобТоп собирается навсегда удалить Geometry Dash! Четверо друзей не позволят этому случиться. Переживите захватывающее приключение команды, бросившей вызов самому создателю, чтобы спасти любимую игру от удаления.
-                    </p>
-                    <div class="meta-row">
-                        <div class="platforms">
-                            <span class="platform-badge">Windows</span>
-                            <span class="platform-badge">Linux</span>
-                            <span class="platform-badge">Godot Engine</span>
+                        <div class="release-col">
+                            <div class="release-date">
+                                <span class="date-label">Ориентировочный выход</span>
+                                <span class="date-value">14.02.2027</span>
+                            </div>
+                            <div class="countdown-box" id="countdown">
+                                <span class="cd-label">До релиза</span>
+                                <div class="cd-row">
+                                    <div class="cd-item"><span id="cd-days">00</span><small>дн</small></div>
+                                    <div class="cd-item"><span id="cd-hours">00</span><small>ч</small></div>
+                                    <div class="cd-item"><span id="cd-mins">00</span><small>мин</small></div>
+                                    <div class="cd-item"><span id="cd-secs">00</span><small>сек</small></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                     <div class="screenshots-section">
