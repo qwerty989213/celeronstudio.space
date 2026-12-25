@@ -312,3 +312,12 @@ body {
     color: var(--gold);
     transform: rotate(90deg);
 }
+
+/* Убираем синюю вспышку при тапе на телефонах и системную обводку фокуса */
+a, button, .screenshot-item, .lightbox-close {
+    -webkit-tap-highlight-color: transparent;
+    outline: none;
+}
+a:focus, button:focus, .screenshot-item:focus {
+    outline: none;
+}
