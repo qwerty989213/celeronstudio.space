@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celeron Studio — Официальный сайт</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">CELERON <span>STUDIO</span></a>
+            <nav class="nav-links">
+                <a href="#history">История</a>
+                <a href="#games">Игры</a>
+                <a href="#upcoming">В разработке</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="badge">Независимая разработка</div>
+                <h1>Создаем игры и полезные утилиты с характером</h1>
+                <p class="hero-sub">Путь от первых экспериментов до собственных миров на движке Godot. Официальный портал проектов Celeron.</p>
+                <div class="hero-actions">
+                    <a href="#upcoming" class="btn btn-gold">Грядущий релиз</a>
+                    <a href="#history" class="btn btn-outline">История студии</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="history" class="section">
+            <div class="container">
+                <h2 class="section-title">История студии</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-card">
+                            <h3>Viper Universe</h3>
+                            <p>Начало пути. Студия была основана под названием Viper Universe и специализировалась на создании первых простеньких игровых проектов на движке Construct 2.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-card">
+                            <h3>HiTeam</h3>
+                            <p>Переосмысление и ребрендинг в HiTeam. Переход к более сложным механикам и разработка игр на базе Construct 3D.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item active">
+                        <div class="timeline-year">2026</div>
+                        <div class="timeline-card">
+                            <h3>Celeron Studio</h3>
+                            <p>Новый этап развития под именем Celeron Studio. Переход на профессиональный движок Godot, создание масштабных игр, а также разработка различных приложений и полезных утилит.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="games" class="section">
+            <div class="container">
+                <h2 class="section-title">Доступные игры</h2>
+                <div class="empty-state">
+                    <div class="empty-icon">✦</div>
+                    <h3>Вышедших проектов пока нет</h3>
+                    <p>Прямо сейчас все силы брошены на разработку нашего главного проекта. Скоро здесь появятся ссылки на скачивание.</p>
+                </div>
+                <!-- ШАБЛОН ВЫШЕДШЕЙ ИГРЫ:
+                <div class="game-card">
+                    <div class="game-info">
+                        <span class="tag">Релиз</span>
+                        <h3>Название игры</h3>
+                        <p>Описание игры...</p>
+                        <div class="platforms">
+                            <span>Windows</span>
+                            <span>Linux</span>
+                        </div>
+                        <a href="ССЫЛКА_НА_GOOGLE_ДИСК" target="_blank" rel="noopener" class="btn btn-gold">Скачать с Google Диска</a>
+                    </div>
+                </div>
+                -->
+            </div>
+        </section>
+
+        <section id="upcoming" class="section">
+            <div class="container">
+                <h2 class="section-title">В разработке</h2>
+                <div class="upcoming-card">
+                    <div class="upcoming-header">
+                        <div>
+                            <span class="tag gold-tag">В разработке</span>
+                            <h3>Fucking Adventures: New Year Edition</h3>
+                        </div>
+                        <div class="release-date">
+                            <span class="date-label">Ориентировочный выход</span>
+                            <span class="date-value">14.02.2027</span>
+                        </div>
+                    </div>
+                    <p class="game-desc">
+                        Новый год, атмосфера праздника и волшебства... Но РобТоп собирается навсегда удалить Geometry Dash! Четверо друзей не позволят этому случиться. Переживите захватывающее приключение команды, бросившей вызов самому создателю, чтобы спасти любимую игру от удаления.
+                    </p>
+                    <div class="meta-row">
+                        <div class="platforms">
+                            <span class="platform-badge">Windows</span>
+                            <span class="platform-badge">Linux</span>
+                            <span class="platform-badge">Godot Engine</span>
+                        </div>
+                    </div>
+                    <div class="screenshots-section">
+                        <h4>Скриншот разработки</h4>
+                        <div class="screenshots-grid single-shot">
+                            <div class="screenshot-item" onclick="openLightbox(this)">
+                                <img src="images/screen1.png" alt="Скриншот 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="placeholder-box">
+                                    <span>Скриншот 1</span>
+                                    <small>Положите файл images/screen1.png</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacts" class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo">CELERON <span>STUDIO</span></div>
+                <p>Официальный оригинальный сайт студии разработки Celeron Studio.</p>
+            </div>
+            <div class="footer-contact">
+                <span class="contact-label">Связаться с автором:</span>
+                <div class="email-box">
+                    <a href="mailto:celeronstudio@gmail.com" id="email-text">celeronstudio@gmail.com</a>
+                    <button onclick="copyEmail()" class="copy-btn" title="Скопировать почту">Копировать</button>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>© 2026 Celeron. Все права защищены. Оригинальный проект Celeron.</p>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close">&times;</span>
+        <img id="lightbox-img" src="" alt="Увеличенный скриншот">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
