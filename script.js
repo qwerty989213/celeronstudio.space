@@ -43,14 +43,14 @@ function closeMobileMenu() {
     if (!burgerBtn || !navLinks) return;
     navLinks.classList.remove('open');
     burgerBtn.classList.remove('active');
-    burgerBtn.innerText = '☰';
+    
 }
 if (burgerBtn && navLinks) {
     burgerBtn.addEventListener('click', (e) => {
         e.stopPropagation();
         const isOpen = navLinks.classList.toggle('open');
         burgerBtn.classList.toggle('active', isOpen);
-        burgerBtn.innerText = isOpen ? '✕' : '☰';
+        
     });
     navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMobileMenu));
     document.addEventListener('click', (e) => {

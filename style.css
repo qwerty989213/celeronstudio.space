@@ -227,3 +227,16 @@ body {
         border-color: rgba(212, 175, 55, 0.25);
     }
 }
+
+@media (max-width: 680px) {
+    .burger-btn { flex-direction: column; gap: 5px; }
+    .burger-btn span {
+        display: block; width: 20px; height: 2px;
+        background: var(--gold); border-radius: 2px;
+        transition: transform 0.3s cubic-bezier(0.25, 1, 0.5, 1), opacity 0.2s ease;
+        transform-origin: center;
+    }
+    .burger-btn.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .burger-btn.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .burger-btn.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
