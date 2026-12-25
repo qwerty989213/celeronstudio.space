@@ -240,3 +240,12 @@ body {
     .burger-btn.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
     .burger-btn.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 }
+
+@media (max-width: 680px) {
+    .burger-btn, .burger-btn:hover, .burger-btn:focus, .burger-btn.active {
+        background: var(--bg-card);
+        border: 1px solid rgba(212, 175, 55, 0.35);
+        outline: none;
+        box-shadow: none;
+    }
+}
