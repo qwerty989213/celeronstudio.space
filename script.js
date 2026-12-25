@@ -19,7 +19,13 @@ function openLightbox(element) {
 }
 
 function closeLightbox() {
-    document.getElementById('lightbox').classList.remove('active');
+    const lightbox = document.getElementById('lightbox');
+    lightbox.classList.remove('active');
+    setTimeout(() => {
+        if (!lightbox.classList.contains('active')) {
+            document.getElementById('lightbox-img').src = '';
+        }
+    }, 350);
 }
 
 document.addEventListener('keydown', (e) => {
@@ -103,3 +109,34 @@ function updateNavOnScroll() {
 window.addEventListener('scroll', updateNavOnScroll);
 window.addEventListener('resize', updateNavOnScroll);
 setTimeout(updateNavOnScroll, 100);
+// Золотой блик за курсором на карточках (обновляется и при движении, и при скролле)
+let lastMouseX = -9999, lastMouseY = -9999;
+const spotlightCards = document.querySelectorAll('.timeline-card, .empty-state, .upcoming-card');
+
+function updateSpotlights() {
+    spotlightCards.forEach(card => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${lastMouseX - rect.left}px`);
+        card.style.setProperty('--mouse-y', `${lastMouseY - rect.top}px`);
+    });
+}
+
+window.addEventListener('mousemove', (e) => {
+    lastMouseX = e.clientX;
+    lastMouseY = e.clientY;
+    updateSpotlights();
+});
+window.addEventListener('scroll', updateSpotlights, { passive: true });
+
+// Объёмный 3D-наклон скриншота при наведении
+document.querySelectorAll('.screenshot-item').forEach(item => {
+    item.addEventListener('mousemove', (e) => {
+        const rect = item.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        item.style.transform = `perspective(700px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) scale(1.02)`;
+    });
+    item.addEventListener('mouseleave', () => {
+        item.style.transform = '';
+    });
+});
